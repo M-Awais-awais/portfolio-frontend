@@ -51,9 +51,11 @@ function Hero() {
               Hire Me
             </a>
 
-            <a
-  href={`${import.meta.env.BASE_URL}CV/Muhammad_Awais_Resume.pdf`}
+      <a
+  href="/CV/Muhammad_Awais_Resume.pdf"
   download="Muhammad_Awais_Resume.pdf"
+  target="_blank"
+  rel="noopener noreferrer"
   className="px-6 py-3 rounded-xl border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-black transition font-medium"
 >
   Download CV
