@@ -23,7 +23,7 @@ const projects = [
     title: "scientific-calculator",
     image: Scientific,
     tech: ["HTML", "CSS", "React.js", "Twailwind css"],
-    github: "https://github.com/M-Awais-awais/scientific-calculator,
+    github: "https://github.com/M-Awais-awais/scientific-calculator",
     live: "https://scientific-calculator-aw.vercel.app/",
     description:
       "A responsive Scientific Calculator developed using React.js with support for basic arithmetic, scientific functions, expression evaluation, and calculation history.",
