@@ -5,7 +5,7 @@ import Dashboard from "../assets/images/dashboardClone.png";
 import Slate from "../assets/images/slate.png";
 import Draz from "../assets/images/Draz.png";
 import Burger from "../assets/images/BurgerMehfil.png"; // Ensure filename matches exact case!
-
+import Scientific from "../assets/images/Scientific.png";
 // Step 2: Define project array
 const projects = [
     {
@@ -20,6 +20,16 @@ const projects = [
   },
   {
     id: 2,
+    title: "scientific-calculator",
+    image: Scientific,
+    tech: ["HTML", "CSS", "React.js", "Twailwind css"],
+    github: "https://github.com/M-Awais-awais/scientific-calculator,
+    live: "https://scientific-calculator-aw.vercel.app/",
+    description:
+      "A responsive Scientific Calculator developed using React.js with support for basic arithmetic, scientific functions, expression evaluation, and calculation history.",
+  },
+  {
+    id: 3,
     title: "DRAZ E-commerce Website Clone",
     image: Draz,
     tech: ["HTML", "CSS", "JavaScript", "Bootstrap 5"],
@@ -30,7 +40,7 @@ const projects = [
   },
  
   {
-    id: 3,
+    id: 4,
     title: "Community Hub",
     image: Dashboard,
     tech: ["HTML", "CSS"],
@@ -40,7 +50,7 @@ const projects = [
       "A modern community dashboard UI clone built using HTML5, CSS3, and Font Awesome. Includes a left sidebar navigation menu, a center content section for featured communities, and a right sidebar displaying notifications, profile information, and activity.",
   },
   {
-    id: 4,
+    id: 5,
     title: "SaaS Product Landing Page",
     image: Slate,
     tech: ["HTML", "CSS", "JavaScript"],
@@ -51,7 +61,7 @@ const projects = [
   },
   
    {
-    id: 5,
+    id: 6,
     title: "Amazon Website Clone",
     image: Amazone,
     tech: ["HTML", "CSS", "JavaScript"],
